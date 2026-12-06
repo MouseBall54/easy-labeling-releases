@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="README.md">English</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <b>繁體中文</b> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.pt-BR.md">Português</a>
+  <a href="../README.md"><img src="../images/flags/us.png" height="14" alt=""> English</a> &nbsp;·&nbsp;
+  <a href="README.ko.md"><img src="../images/flags/kr.png" height="14" alt=""> 한국어</a> &nbsp;·&nbsp;
+  <a href="README.ja.md"><img src="../images/flags/jp.png" height="14" alt=""> 日本語</a> &nbsp;·&nbsp;
+  <a href="README.zh-CN.md"><img src="../images/flags/cn.png" height="14" alt=""> 简体中文</a> &nbsp;·&nbsp;
+  <img src="../images/flags/tw.png" height="14" alt=""> <b>繁體中文</b> &nbsp;·&nbsp;
+  <a href="README.es.md"><img src="../images/flags/es.png" height="14" alt=""> Español</a> &nbsp;·&nbsp;
+  <a href="README.fr.md"><img src="../images/flags/fr.png" height="14" alt=""> Français</a> &nbsp;·&nbsp;
+  <a href="README.de.md"><img src="../images/flags/de.png" height="14" alt=""> Deutsch</a> &nbsp;·&nbsp;
+  <a href="README.pt-BR.md"><img src="../images/flags/br.png" height="14" alt=""> Português</a>
 </p>
 
 <p align="center">
-  <img src="images/main.png" alt="Easy Labeling 主畫面" width="100%">
+  <img src="../images/main.png" alt="Easy Labeling 主畫面" width="100%">
 </p>
 
 <h1 align="center">Easy Labeling</h1>
@@ -59,7 +59,40 @@
 
 ### Detection：框標註
 
-<img src="images/detection.png" alt="Detection 畫面" width="100%">
+<img src="../images/detection.png" alt="Detection 畫面" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 全選、複製、貼上 |
+| `Ctrl+B`, 按兩下 | 變更類別對話框 |
+| `0` … `9` | 所選框的類別 |
+| `Delete` / `Backspace` | 刪除 |
+| 方向鍵, Shift+方向鍵 | 移動 1px、10px |
+| `Alt+Shift+L` / `R` / `T` / `D` | 靠左 / 靠右 / 靠上 / 靠下對齊 |
+| `Alt+Shift+C` / `M` | 依欄 / 依列置中對齊 |
+| `Alt+Shift+S` | 依列組將欄置中對齊 |
+| `Alt+Shift+H` / `V` | 水平 / 垂直平均分布 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 全選、複製、貼上 |
+| `Ctrl+B`, 按兩下 | 變更類別對話框 |
+| `0` … `9` | 所選框的類別 |
+| `Delete` / `Backspace` | 刪除 |
+| 方向鍵, Shift+方向鍵 | 移動 1px、10px |
+| `Alt+Shift+L` / `R` / `T` / `D` | 靠左 / 靠右 / 靠上 / 靠下對齊 |
+| `Alt+Shift+C` / `M` | 依欄 / 依列置中對齊 |
+| `Alt+Shift+S` | 依列組將欄置中對齊 |
+| `Alt+Shift+H` / `V` | 水平 / 垂直平均分布 |
+<!-- /shortcuts -->
+
 
 - 用 `Draw` 畫框，用 `Edit` 移動或調整大小（`Ctrl+Q` 切換）。數字鍵 `0`–`9` 變更所選框的類別。
 - 右側的 **Annotation Inspector** 顯示各類別數量，可依類別一次選取，也可直接輸入座標與尺寸。
@@ -69,7 +102,30 @@
 
 ### Refine：讓框貼合實際邊界
 
-<img src="images/refine.png" alt="Refine 工作區" width="100%">
+<img src="../images/refine.png" alt="Refine 工作區" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `R` | 開啟 / 關閉 Refine 分頁 |
+| `E` / `Shift+E` | 套用到 Selected / All boxes（目前模式） |
+| `N` / `Shift+N` | 下一個 / 上一個待審核項目 |
+| `F` | 核准並前往下一個 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `R` | 開啟 / 關閉 Refine 分頁 |
+| `E` / `Shift+E` | 套用到 Selected / All boxes（目前模式） |
+| `N` / `Shift+N` | 下一個 / 上一個待審核項目 |
+| `F` | 核准並前往下一個 |
+<!-- /shortcuts -->
+
 
 將手動大略繪製的框自動貼合到影像的實際邊界。
 
@@ -78,13 +134,32 @@
 - **Recenter：** 維持尺寸不變，移到物體中心。
 - 可對所選框、全部框、特定類別或**整個資料夾**執行，再於 Review 中逐一確認可疑結果並核准。
 
-<img src="images/refine-lab.png" alt="Refine Lab" width="100%">
+<img src="../images/refine-lab.png" alt="Refine Lab" width="100%">
 
 **Refine Lab** 是以實際框為案例調整設定的視窗。它為每一邊顯示搜尋範圍、亮度曲線、變化量曲線以及選擇該位置的依據，讓你一邊看結果一邊建立各類別的規則與預設。
 
 ### 範本比對與版面配置
 
-<img src="images/template-matching.png" alt="Template Matching Setup" width="100%">
+<img src="../images/template-matching.png" alt="Template Matching Setup" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| 滑鼠滾輪, `Ctrl`+滑鼠滾輪 | 捲動、以指標為中心縮放 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| 滑鼠滾輪, `Ctrl`+滑鼠滾輪 | 捲動、以指標為中心縮放 |
+<!-- /shortcuts -->
+
 
 - 在影像中框選一個區域作為範本，就能找出所有相似物體並建立框（**Multiple Boxes**）。
 - 也可以先找到一個基準物體，再於其周圍一次放置已儲存的框版面配置（**Best Match + Layout**），適合重複圖案的影像。
@@ -92,7 +167,24 @@
 
 ### Preprocess：SEM/TEM 影像校正
 
-<img src="images/preprocess.png" alt="Image Preprocessing" width="100%">
+<img src="../images/preprocess.png" alt="Image Preprocessing" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `Q` | Original ↔ Processed 檢視 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `Q` | Original ↔ Processed 檢視 |
+<!-- /shortcuts -->
+
 
 - Median、Destripe（去除條紋）、Flatten（背景平坦化）、Denoise（保留邊緣的降噪）、CLAHE、Auto levels、Contrast、Gamma。
 - 濾鏡不會改變邊界位置，因此在校正後的影像（Processed）上執行 Refine、範本比對與 AI Select，得到的座標與原始影像相同。
@@ -100,7 +192,7 @@
 
 ### Review：標籤品質檢查
 
-<img src="images/review.png" alt="Review 畫面" width="100%">
+<img src="../images/review.png" alt="Review 畫面" width="100%">
 
 - 開啟資料夾後會在背景檢查所有標籤，找出重複框、過小的框、超出影像的框與缺少的必要類別。
 - 在影像清單中只顯示有問題的影像，並逐一依檢查結果修正。
@@ -108,7 +200,34 @@
 
 ### Segmentation：遮罩標註
 
-<img src="images/segmentation.png" alt="Segmentation 畫面" width="100%">
+<img src="../images/segmentation.png" alt="Segmentation 畫面" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `1` … `9`, `0` | 塗色類別、Erase |
+| `Numpad +` / `Numpad -` | 筆刷大小 |
+| `B` | 顯示 / 隱藏超像素邊界 |
+| `Enter` / `Esc` | 完成 / 取消 Polygon，套用 / 捨棄 AI Select |
+| `Ctrl+B`, 按兩下 （Edit） | 變更區域類別 |
+| `Delete` / `Backspace` （Edit） | 刪除所選區域 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 快速鍵**
+
+| 按鍵 | 作用 |
+|---|---|
+| `1` … `9`, `0` | 塗色類別、Erase |
+| `Numpad +` / `Numpad -` | 筆刷大小 |
+| `B` | 顯示 / 隱藏超像素邊界 |
+| `Enter` / `Esc` | 完成 / 取消 Polygon，套用 / 捨棄 AI Select |
+| `Ctrl+B`, 按兩下 （Edit） | 變更區域類別 |
+| `Delete` / `Backspace` （Edit） | 刪除所選區域 |
+<!-- /shortcuts -->
+
 
 | 工具 | 作用 |
 |---|---|
@@ -156,22 +275,43 @@ claude mcp add easy-labeling -- "%LOCALAPPDATA%\Easy Labeling\easy-labeling-mcp.
 
 支援的影像：JPG、PNG、GIF、TIFF（8 位元灰階 TIFF 由原生程式碼快速讀取）。
 
-## 常用快速鍵
+## 快速鍵
 
-| 按鍵 | 作用 |
-|---|---|
-| `A` / `D` | 上一張 / 下一張影像 |
-| `Ctrl+S` | 儲存 |
-| `Ctrl+Z` / `Ctrl+Y` | 復原 / 重做 |
-| `Ctrl+Q` | Draw ↔ Edit（Segmentation 中為塗色工具 ↔ Edit） |
-| `Q` | Original ↔ Processed 檢視 |
-| 滑鼠滾輪、`Alt`/`Ctrl+拖曳` | 縮放、平移 |
-| `0`–`9` | 所選框的類別（Segmentation 中為塗色類別，`0` 為 Erase） |
-| 方向鍵、`Shift+方向鍵` | 框移動 1px、10px |
-| `R` | 開啟/關閉 Refine 分頁 |
-| `E` / `Shift+E` | 對所選框 / 全部框套用 Refine |
-| `N` / `F` | 下一個待審核項目 / 核准並前往下一個 |
-| `Enter` / `Esc` | 套用 / 取消 Polygon 與 AI Select |
+輸入框取得焦點時，大多數快速鍵不會作用，以免干擾數字輸入。
+
+| 範圍 | 按鍵 | 作用 |
+|---|---|---|
+| 通用 | `A` / `D` | 上一張 / 下一張影像 |
+| 通用 | `Ctrl+S` | 儲存 |
+| 通用 | `Ctrl+Z`, `Ctrl+Y` / `Ctrl+Shift+Z` | 復原、重做 |
+| 通用 | `Ctrl+Q` | Draw ↔ Edit（Segmentation 中為塗色工具 ↔ Edit） |
+| 通用 | `Q` | Original ↔ Processed 檢視 |
+| 通用 | `Ctrl+L`, `Shift+1`/`2`/`3` | Label-only view，背景白 / 黑 / 灰 |
+| 通用 | `Ctrl+H` | 隱藏 / 顯示所有類別（Segmentation 中為遮罩疊加層） |
+| 通用 | `Ctrl+1` … `Ctrl+9` | 切換到第 n 個標籤資料夾 |
+| 通用 | `Esc` | 取消選取，取消目前的輸入 |
+| 通用 | 滑鼠滾輪, `Alt`/`Ctrl`+拖曳 | 縮放、平移 |
+| Detection | `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 全選、複製、貼上 |
+| Detection | `Ctrl+B`, 按兩下 | 變更類別對話框 |
+| Detection | `0` … `9` | 所選框的類別 |
+| Detection | `Delete` / `Backspace` | 刪除 |
+| Detection | 方向鍵, Shift+方向鍵 | 移動 1px、10px |
+| Detection | `Alt+Shift+L` / `R` / `T` / `D` | 靠左 / 靠右 / 靠上 / 靠下對齊 |
+| Detection | `Alt+Shift+C` / `M` | 依欄 / 依列置中對齊 |
+| Detection | `Alt+Shift+S` | 依列組將欄置中對齊 |
+| Detection | `Alt+Shift+H` / `V` | 水平 / 垂直平均分布 |
+| Refine | `R` | 開啟 / 關閉 Refine 分頁 |
+| Refine | `E` / `Shift+E` | 套用到 Selected / All boxes（目前模式） |
+| Refine | `N` / `Shift+N` | 下一個 / 上一個待審核項目 |
+| Refine | `F` | 核准並前往下一個 |
+| Segmentation | `1` … `9`, `0` | 塗色類別、Erase |
+| Segmentation | `Numpad +` / `Numpad -` | 筆刷大小 |
+| Segmentation | `B` | 顯示 / 隱藏超像素邊界 |
+| Segmentation | `Enter` / `Esc` | 完成 / 取消 Polygon，套用 / 捨棄 AI Select |
+| Segmentation | `Ctrl+B`, 按兩下 （Edit） | 變更區域類別 |
+| Segmentation | `Delete` / `Backspace` （Edit） | 刪除所選區域 |
+| Template Setup | `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Template Setup | 滑鼠滾輪, `Ctrl`+滑鼠滾輪 | 捲動、以指標為中心縮放 |
 
 ## 隱私
 

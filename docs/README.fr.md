@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="README.md">English</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.es.md">Español</a> ·
-  <b>Français</b> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.pt-BR.md">Português</a>
+  <a href="../README.md"><img src="../images/flags/us.png" height="14" alt=""> English</a> &nbsp;·&nbsp;
+  <a href="README.ko.md"><img src="../images/flags/kr.png" height="14" alt=""> 한국어</a> &nbsp;·&nbsp;
+  <a href="README.ja.md"><img src="../images/flags/jp.png" height="14" alt=""> 日本語</a> &nbsp;·&nbsp;
+  <a href="README.zh-CN.md"><img src="../images/flags/cn.png" height="14" alt=""> 简体中文</a> &nbsp;·&nbsp;
+  <a href="README.zh-TW.md"><img src="../images/flags/tw.png" height="14" alt=""> 繁體中文</a> &nbsp;·&nbsp;
+  <a href="README.es.md"><img src="../images/flags/es.png" height="14" alt=""> Español</a> &nbsp;·&nbsp;
+  <img src="../images/flags/fr.png" height="14" alt=""> <b>Français</b> &nbsp;·&nbsp;
+  <a href="README.de.md"><img src="../images/flags/de.png" height="14" alt=""> Deutsch</a> &nbsp;·&nbsp;
+  <a href="README.pt-BR.md"><img src="../images/flags/br.png" height="14" alt=""> Português</a>
 </p>
 
 <p align="center">
-  <img src="images/main.png" alt="Fenêtre principale d'Easy Labeling" width="100%">
+  <img src="../images/main.png" alt="Fenêtre principale d'Easy Labeling" width="100%">
 </p>
 
 <h1 align="center">Easy Labeling</h1>
@@ -59,7 +59,40 @@ Au premier lancement, **Load Sample** ouvre un jeu de données d'exemple (17 ima
 
 ### Detection : annotation par boîtes
 
-<img src="images/detection.png" alt="Vue Detection" width="100%">
+<img src="../images/detection.png" alt="Vue Detection" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Tout sélectionner, copier, coller |
+| `Ctrl+B`, double-clic | Fenêtre de changement de classe |
+| `0` … `9` | Classe des boîtes sélectionnées |
+| `Delete` / `Backspace` | Supprimer |
+| Flèches, Shift+flèches | Déplacer de 1 px, 10 px |
+| `Alt+Shift+L` / `R` / `T` / `D` | Aligner à gauche / droite / en haut / en bas |
+| `Alt+Shift+C` / `M` | Centrer par colonne / par ligne |
+| `Alt+Shift+S` | Centrer les colonnes par groupe de lignes |
+| `Alt+Shift+H` / `V` | Répartir horizontalement / verticalement |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Tout sélectionner, copier, coller |
+| `Ctrl+B`, double-clic | Fenêtre de changement de classe |
+| `0` … `9` | Classe des boîtes sélectionnées |
+| `Delete` / `Backspace` | Supprimer |
+| Flèches, Shift+flèches | Déplacer de 1 px, 10 px |
+| `Alt+Shift+L` / `R` / `T` / `D` | Aligner à gauche / droite / en haut / en bas |
+| `Alt+Shift+C` / `M` | Centrer par colonne / par ligne |
+| `Alt+Shift+S` | Centrer les colonnes par groupe de lignes |
+| `Alt+Shift+H` / `V` | Répartir horizontalement / verticalement |
+<!-- /shortcuts -->
+
 
 - Dessinez des boîtes avec `Draw`, déplacez-les ou redimensionnez-les avec `Edit` (bascule avec `Ctrl+Q`). Les touches `0`–`9` définissent la classe des boîtes sélectionnées.
 - L'**Annotation Inspector** à droite affiche le nombre par classe, sélectionne une classe entière d'un coup et accepte des coordonnées et tailles exactes.
@@ -69,7 +102,30 @@ Au premier lancement, **Load Sample** ouvre un jeu de données d'exemple (17 ima
 
 ### Refine : caler les boîtes sur les vrais contours
 
-<img src="images/refine.png" alt="Espace de travail Refine" width="100%">
+<img src="../images/refine.png" alt="Espace de travail Refine" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `R` | Ouvrir / fermer l'onglet Refine |
+| `E` / `Shift+E` | Appliquer à Selected / All boxes (mode actuel) |
+| `N` / `Shift+N` | Élément suivant / précédent à relire |
+| `F` | Approuver et passer au suivant |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `R` | Ouvrir / fermer l'onglet Refine |
+| `E` / `Shift+E` | Appliquer à Selected / All boxes (mode actuel) |
+| `N` / `Shift+N` | Élément suivant / précédent à relire |
+| `F` | Approuver et passer au suivant |
+<!-- /shortcuts -->
+
 
 Les boîtes tracées grossièrement à la main sont ajustées aux contours réels de l'image.
 
@@ -78,13 +134,32 @@ Les boîtes tracées grossièrement à la main sont ajustées aux contours réel
 - **Recenter :** garde la taille et déplace la boîte au centre de l'objet.
 - Lancez-le sur les boîtes sélectionnées, toutes les boîtes, une classe ou **tout un dossier**, puis vérifiez et approuvez un par un les résultats douteux dans Review.
 
-<img src="images/refine-lab.png" alt="Refine Lab" width="100%">
+<img src="../images/refine-lab.png" alt="Refine Lab" width="100%">
 
 Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas de test. Pour chaque côté, il montre la zone de recherche, le profil de luminosité, la courbe de variation et la raison du choix de cette position, pour construire des règles et préréglages par classe en voyant le résultat.
 
 ### Template matching et dispositions
 
-<img src="images/template-matching.png" alt="Template Matching Setup" width="100%">
+<img src="../images/template-matching.png" alt="Template Matching Setup" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Molette, `Ctrl`+molette | Défiler, zoomer sous le pointeur |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Molette, `Ctrl`+molette | Défiler, zoomer sous le pointeur |
+<!-- /shortcuts -->
+
 
 - Désignez une zone comme modèle : chaque objet similaire devient une boîte (**Multiple Boxes**).
 - Ou trouvez un objet de référence et placez autour de lui une disposition de boîtes enregistrée en une seule étape (**Best Match + Layout**), utile pour les motifs répétés.
@@ -92,7 +167,24 @@ Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas 
 
 ### Preprocess : correction des images SEM/TEM
 
-<img src="images/preprocess.png" alt="Image Preprocessing" width="100%">
+<img src="../images/preprocess.png" alt="Image Preprocessing" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `Q` | Vue Original ↔ Processed |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `Q` | Vue Original ↔ Processed |
+<!-- /shortcuts -->
+
 
 - Median, Destripe (suppression des stries), Flatten (aplanissement du fond), Denoise (préservant les contours), CLAHE, Auto levels, Contrast, Gamma.
 - Les filtres conservent la position des contours : Refine, le template matching et AI Select sur l'image Processed donnent les mêmes coordonnées que sur l'original.
@@ -100,7 +192,7 @@ Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas 
 
 ### Review : contrôle qualité des étiquettes
 
-<img src="images/review.png" alt="Vue Review" width="100%">
+<img src="../images/review.png" alt="Vue Review" width="100%">
 
 - À l'ouverture d'un dossier, toutes les étiquettes sont contrôlées en arrière-plan : boîtes en double, trop petites, hors de l'image et classes obligatoires manquantes.
 - Filtrez la liste sur les images à problème et parcourez les constats un par un.
@@ -108,7 +200,34 @@ Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas 
 
 ### Segmentation : annotation par masques
 
-<img src="images/segmentation.png" alt="Vue Segmentation" width="100%">
+<img src="../images/segmentation.png" alt="Vue Segmentation" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `1` … `9`, `0` | Classe de peinture, Erase |
+| `Numpad +` / `Numpad -` | Taille du pinceau |
+| `B` | Afficher / masquer les contours des superpixels |
+| `Enter` / `Esc` | Terminer / annuler Polygon ; appliquer / abandonner AI Select |
+| `Ctrl+B`, double-clic (Edit) | Changer la classe de la région |
+| `Delete` / `Backspace` (Edit) | Supprimer la région sélectionnée |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Raccourcis**
+
+| Touche | Action |
+|---|---|
+| `1` … `9`, `0` | Classe de peinture, Erase |
+| `Numpad +` / `Numpad -` | Taille du pinceau |
+| `B` | Afficher / masquer les contours des superpixels |
+| `Enter` / `Esc` | Terminer / annuler Polygon ; appliquer / abandonner AI Select |
+| `Ctrl+B`, double-clic (Edit) | Changer la classe de la région |
+| `Delete` / `Backspace` (Edit) | Supprimer la région sélectionnée |
+<!-- /shortcuts -->
+
 
 | Outil | Rôle |
 |---|---|
@@ -156,22 +275,43 @@ Les étiquettes sont enregistrées dans des formats standard à l'intérieur du 
 
 Images prises en charge : JPG, PNG, GIF, TIFF (les TIFF en niveaux de gris 8 bits sont décodés nativement et rapidement).
 
-## Raccourcis courants
+## Raccourcis clavier
 
-| Touche | Action |
-|---|---|
-| `A` / `D` | Image précédente / suivante |
-| `Ctrl+S` | Enregistrer |
-| `Ctrl+Z` / `Ctrl+Y` | Annuler / Rétablir |
-| `Ctrl+Q` | Draw ↔ Edit (Segmentation : outil de peinture ↔ Edit) |
-| `Q` | Vue Original ↔ Processed |
-| Molette, `Alt`/`Ctrl+glisser` | Zoom, déplacement |
-| `0`–`9` | Classe des boîtes sélectionnées (Segmentation : classe de peinture, `0` efface) |
-| Flèches, `Shift+flèches` | Déplacer les boîtes de 1 px, 10 px |
-| `R` | Ouvrir/fermer l'onglet Refine |
-| `E` / `Shift+E` | Appliquer Refine aux boîtes sélectionnées / à toutes |
-| `N` / `F` | Élément suivant à relire / approuver et passer au suivant |
-| `Enter` / `Esc` | Appliquer / annuler Polygon et AI Select |
+La plupart des raccourcis sont inactifs lorsqu'un champ de saisie a le focus, pour ne pas gêner la saisie de nombres.
+
+| Zone | Touche | Action |
+|---|---|---|
+| Général | `A` / `D` | Image précédente / suivante |
+| Général | `Ctrl+S` | Enregistrer |
+| Général | `Ctrl+Z`, `Ctrl+Y` / `Ctrl+Shift+Z` | Annuler, rétablir |
+| Général | `Ctrl+Q` | Draw ↔ Edit (Segmentation : outil de peinture ↔ Edit) |
+| Général | `Q` | Vue Original ↔ Processed |
+| Général | `Ctrl+L`, `Shift+1`/`2`/`3` | Vue Label-only ; fond blanc / noir / gris |
+| Général | `Ctrl+H` | Masquer / afficher toutes les classes (Segmentation : calque des masques) |
+| Général | `Ctrl+1` … `Ctrl+9` | Passer au n-ième dossier d'étiquettes |
+| Général | `Esc` | Désélectionner, annuler la saisie en cours |
+| Général | Molette, `Alt`/`Ctrl`+glisser | Zoom, déplacement |
+| Detection | `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Tout sélectionner, copier, coller |
+| Detection | `Ctrl+B`, double-clic | Fenêtre de changement de classe |
+| Detection | `0` … `9` | Classe des boîtes sélectionnées |
+| Detection | `Delete` / `Backspace` | Supprimer |
+| Detection | Flèches, Shift+flèches | Déplacer de 1 px, 10 px |
+| Detection | `Alt+Shift+L` / `R` / `T` / `D` | Aligner à gauche / droite / en haut / en bas |
+| Detection | `Alt+Shift+C` / `M` | Centrer par colonne / par ligne |
+| Detection | `Alt+Shift+S` | Centrer les colonnes par groupe de lignes |
+| Detection | `Alt+Shift+H` / `V` | Répartir horizontalement / verticalement |
+| Refine | `R` | Ouvrir / fermer l'onglet Refine |
+| Refine | `E` / `Shift+E` | Appliquer à Selected / All boxes (mode actuel) |
+| Refine | `N` / `Shift+N` | Élément suivant / précédent à relire |
+| Refine | `F` | Approuver et passer au suivant |
+| Segmentation | `1` … `9`, `0` | Classe de peinture, Erase |
+| Segmentation | `Numpad +` / `Numpad -` | Taille du pinceau |
+| Segmentation | `B` | Afficher / masquer les contours des superpixels |
+| Segmentation | `Enter` / `Esc` | Terminer / annuler Polygon ; appliquer / abandonner AI Select |
+| Segmentation | `Ctrl+B`, double-clic (Edit) | Changer la classe de la région |
+| Segmentation | `Delete` / `Backspace` (Edit) | Supprimer la région sélectionnée |
+| Template Setup | `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Template Setup | Molette, `Ctrl`+molette | Défiler, zoomer sous le pointeur |
 
 ## Confidentialité
 

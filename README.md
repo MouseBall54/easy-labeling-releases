@@ -1,13 +1,13 @@
 <p align="center">
-  <b>English</b> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.pt-BR.md">Português</a>
+  <img src="images/flags/us.png" height="14" alt=""> <b>English</b> &nbsp;·&nbsp;
+  <a href="docs/README.ko.md"><img src="images/flags/kr.png" height="14" alt=""> 한국어</a> &nbsp;·&nbsp;
+  <a href="docs/README.ja.md"><img src="images/flags/jp.png" height="14" alt=""> 日本語</a> &nbsp;·&nbsp;
+  <a href="docs/README.zh-CN.md"><img src="images/flags/cn.png" height="14" alt=""> 简体中文</a> &nbsp;·&nbsp;
+  <a href="docs/README.zh-TW.md"><img src="images/flags/tw.png" height="14" alt=""> 繁體中文</a> &nbsp;·&nbsp;
+  <a href="docs/README.es.md"><img src="images/flags/es.png" height="14" alt=""> Español</a> &nbsp;·&nbsp;
+  <a href="docs/README.fr.md"><img src="images/flags/fr.png" height="14" alt=""> Français</a> &nbsp;·&nbsp;
+  <a href="docs/README.de.md"><img src="images/flags/de.png" height="14" alt=""> Deutsch</a> &nbsp;·&nbsp;
+  <a href="docs/README.pt-BR.md"><img src="images/flags/br.png" height="14" alt=""> Português</a>
 </p>
 
 <p align="center">
@@ -61,6 +61,39 @@ On first launch, **Load Sample** opens a sample dataset (17 images with boxes, m
 
 <img src="images/detection.png" alt="Detection view" width="100%">
 
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Select all, copy, paste |
+| `Ctrl+B`, double-click | Class change dialog |
+| `0` … `9` | Class of the selected boxes |
+| `Delete` / `Backspace` | Delete |
+| Arrows, Shift+arrows | Move by 1 px, 10 px |
+| `Alt+Shift+L` / `R` / `T` / `D` | Align left / right / top / bottom |
+| `Alt+Shift+C` / `M` | Center by column / by row |
+| `Alt+Shift+S` | Center columns per set of rows |
+| `Alt+Shift+H` / `V` | Distribute horizontally / vertically |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Select all, copy, paste |
+| `Ctrl+B`, double-click | Class change dialog |
+| `0` … `9` | Class of the selected boxes |
+| `Delete` / `Backspace` | Delete |
+| Arrows, Shift+arrows | Move by 1 px, 10 px |
+| `Alt+Shift+L` / `R` / `T` / `D` | Align left / right / top / bottom |
+| `Alt+Shift+C` / `M` | Center by column / by row |
+| `Alt+Shift+S` | Center columns per set of rows |
+| `Alt+Shift+H` / `V` | Distribute horizontally / vertically |
+<!-- /shortcuts -->
+
+
 - Draw boxes with `Draw`, move or resize them with `Edit` (switch with `Ctrl+Q`). Number keys `0`–`9` set the class of the selected boxes.
 - The **Annotation Inspector** on the right shows counts per class, selects a whole class at once, and takes exact coordinates and sizes.
 - The **Transform** tab aligns, distributes, moves and resizes many boxes together, and applies saved box layouts.
@@ -70,6 +103,29 @@ On first launch, **Load Sample** opens a sample dataset (17 images with boxes, m
 ### Refine: snap boxes to real edges
 
 <img src="images/refine.png" alt="Refine workspace" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `R` | Open / close the Refine tab |
+| `E` / `Shift+E` | Apply to Selected / All boxes (current mode) |
+| `N` / `Shift+N` | Next / previous item to review |
+| `F` | Approve and go to the next |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `R` | Open / close the Refine tab |
+| `E` / `Shift+E` | Apply to Selected / All boxes (current mode) |
+| `N` / `Shift+N` | Next / previous item to review |
+| `F` | Approve and go to the next |
+<!-- /shortcuts -->
+
 
 Roughly drawn boxes are fitted to the actual boundaries in the image.
 
@@ -86,6 +142,25 @@ The **Refine Lab** tunes settings on real boxes as test cases. For each side it 
 
 <img src="images/template-matching.png" alt="Template Matching Setup" width="100%">
 
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Mouse wheel, `Ctrl`+mouse wheel | Scroll, zoom at the pointer |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Mouse wheel, `Ctrl`+mouse wheel | Scroll, zoom at the pointer |
+<!-- /shortcuts -->
+
+
 - Mark one region as a template and every similar object becomes a box (**Multiple Boxes**).
 - Or find one anchor object and place a saved arrangement of boxes around it in one step (**Best Match + Layout**), useful for repeating patterns.
 - Preview before applying, save it as a preset, and **run it over a whole folder**.
@@ -93,6 +168,23 @@ The **Refine Lab** tunes settings on real boxes as test cases. For each side it 
 ### Preprocess: SEM/TEM image correction
 
 <img src="images/preprocess.png" alt="Image Preprocessing" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `Q` | Original ↔ Processed view |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `Q` | Original ↔ Processed view |
+<!-- /shortcuts -->
+
 
 - Median, Destripe, Flatten (background flattening), Denoise (edge-preserving), CLAHE, Auto levels, Contrast, Gamma.
 - The filters keep edge positions, so Refine, template matching and AI Select on the Processed image give the same coordinates as on the original.
@@ -109,6 +201,33 @@ The **Refine Lab** tunes settings on real boxes as test cases. For each side it 
 ### Segmentation: mask labeling
 
 <img src="images/segmentation.png" alt="Segmentation view" width="100%">
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `1` … `9`, `0` | Paint class, Erase |
+| `Numpad +` / `Numpad -` | Brush size |
+| `B` | Show / hide superpixel boundaries |
+| `Enter` / `Esc` | Complete / cancel Polygon; apply / discard AI Select |
+| `Ctrl+B`, double-click (Edit) | Change the region's class |
+| `Delete` / `Backspace` (Edit) | Delete the selected region |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ Shortcuts**
+
+| Key | Action |
+|---|---|
+| `1` … `9`, `0` | Paint class, Erase |
+| `Numpad +` / `Numpad -` | Brush size |
+| `B` | Show / hide superpixel boundaries |
+| `Enter` / `Esc` | Complete / cancel Polygon; apply / discard AI Select |
+| `Ctrl+B`, double-click (Edit) | Change the region's class |
+| `Delete` / `Backspace` (Edit) | Delete the selected region |
+<!-- /shortcuts -->
+
 
 | Tool | What it does |
 |---|---|
@@ -156,22 +275,43 @@ Labels are stored in standard formats inside the image folder, ready for your tr
 
 Supported images: JPG, PNG, GIF, TIFF (8-bit grayscale TIFFs are decoded natively and fast).
 
-## Common shortcuts
+## Keyboard shortcuts
 
-| Key | Action |
-|---|---|
-| `A` / `D` | Previous / next image |
-| `Ctrl+S` | Save |
-| `Ctrl+Z` / `Ctrl+Y` | Undo / Redo |
-| `Ctrl+Q` | Draw ↔ Edit (Segmentation: paint tool ↔ Edit) |
-| `Q` | Original ↔ Processed view |
-| Mouse wheel, `Alt`/`Ctrl+drag` | Zoom, pan |
-| `0`–`9` | Class of the selected boxes (Segmentation: paint class, `0` erases) |
-| Arrows, `Shift+arrows` | Move boxes by 1 px, 10 px |
-| `R` | Open/close the Refine tab |
-| `E` / `Shift+E` | Refine the selected boxes / all boxes |
-| `N` / `F` | Next item to review / approve and go to the next |
-| `Enter` / `Esc` | Apply / cancel Polygon and AI Select |
+Most shortcuts are off while a text field has focus, so they never get in the way of typing numbers.
+
+| Area | Key | Action |
+|---|---|---|
+| Common | `A` / `D` | Previous / next image |
+| Common | `Ctrl+S` | Save |
+| Common | `Ctrl+Z`, `Ctrl+Y` / `Ctrl+Shift+Z` | Undo, redo |
+| Common | `Ctrl+Q` | Draw ↔ Edit (Segmentation: paint tool ↔ Edit) |
+| Common | `Q` | Original ↔ Processed view |
+| Common | `Ctrl+L`, `Shift+1`/`2`/`3` | Label-only view; white / black / gray background |
+| Common | `Ctrl+H` | Hide / show all classes (Segmentation: mask overlay) |
+| Common | `Ctrl+1` … `Ctrl+9` | Switch to the nth label folder |
+| Common | `Esc` | Clear the selection, cancel the current input |
+| Common | Mouse wheel, `Alt`/`Ctrl`+drag | Zoom, pan |
+| Detection | `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Select all, copy, paste |
+| Detection | `Ctrl+B`, double-click | Class change dialog |
+| Detection | `0` … `9` | Class of the selected boxes |
+| Detection | `Delete` / `Backspace` | Delete |
+| Detection | Arrows, Shift+arrows | Move by 1 px, 10 px |
+| Detection | `Alt+Shift+L` / `R` / `T` / `D` | Align left / right / top / bottom |
+| Detection | `Alt+Shift+C` / `M` | Center by column / by row |
+| Detection | `Alt+Shift+S` | Center columns per set of rows |
+| Detection | `Alt+Shift+H` / `V` | Distribute horizontally / vertically |
+| Refine | `R` | Open / close the Refine tab |
+| Refine | `E` / `Shift+E` | Apply to Selected / All boxes (current mode) |
+| Refine | `N` / `Shift+N` | Next / previous item to review |
+| Refine | `F` | Approve and go to the next |
+| Segmentation | `1` … `9`, `0` | Paint class, Erase |
+| Segmentation | `Numpad +` / `Numpad -` | Brush size |
+| Segmentation | `B` | Show / hide superpixel boundaries |
+| Segmentation | `Enter` / `Esc` | Complete / cancel Polygon; apply / discard AI Select |
+| Segmentation | `Ctrl+B`, double-click (Edit) | Change the region's class |
+| Segmentation | `Delete` / `Backspace` (Edit) | Delete the selected region |
+| Template Setup | `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Template Setup | Mouse wheel, `Ctrl`+mouse wheel | Scroll, zoom at the pointer |
 
 ## Privacy
 

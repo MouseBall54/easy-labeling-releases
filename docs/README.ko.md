@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="README.md">English</a> ·
-  <b>한국어</b> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.pt-BR.md">Português</a>
+  <a href="../README.md"><img src="../images/flags/us.png" height="14" alt=""> English</a> &nbsp;·&nbsp;
+  <img src="../images/flags/kr.png" height="14" alt=""> <b>한국어</b> &nbsp;·&nbsp;
+  <a href="README.ja.md"><img src="../images/flags/jp.png" height="14" alt=""> 日本語</a> &nbsp;·&nbsp;
+  <a href="README.zh-CN.md"><img src="../images/flags/cn.png" height="14" alt=""> 简体中文</a> &nbsp;·&nbsp;
+  <a href="README.zh-TW.md"><img src="../images/flags/tw.png" height="14" alt=""> 繁體中文</a> &nbsp;·&nbsp;
+  <a href="README.es.md"><img src="../images/flags/es.png" height="14" alt=""> Español</a> &nbsp;·&nbsp;
+  <a href="README.fr.md"><img src="../images/flags/fr.png" height="14" alt=""> Français</a> &nbsp;·&nbsp;
+  <a href="README.de.md"><img src="../images/flags/de.png" height="14" alt=""> Deutsch</a> &nbsp;·&nbsp;
+  <a href="README.pt-BR.md"><img src="../images/flags/br.png" height="14" alt=""> Português</a>
 </p>
 
 <p align="center">
-  <img src="images/main.png" alt="Easy Labeling 메인 화면" width="100%">
+  <img src="../images/main.png" alt="Easy Labeling 메인 화면" width="100%">
 </p>
 
 <h1 align="center">Easy Labeling</h1>
@@ -59,7 +59,40 @@
 
 ### Detection: 박스 라벨링
 
-<img src="images/detection.png" alt="Detection 화면" width="100%">
+<img src="../images/detection.png" alt="Detection 화면" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 전체 선택, 복사, 붙여넣기 |
+| `Ctrl+B`, 더블클릭 | 클래스 변경 창 |
+| `0` … `9` | 선택한 박스의 클래스 |
+| `Delete` / `Backspace` | 삭제 |
+| 화살표, Shift+화살표 | 1px, 10px 이동 |
+| `Alt+Shift+L` / `R` / `T` / `D` | 좌 / 우 / 상 / 하 정렬 |
+| `Alt+Shift+C` / `M` | 열별 / 행별 가운데 정렬 |
+| `Alt+Shift+S` | 행 세트별 열 가운데 정렬 |
+| `Alt+Shift+H` / `V` | 가로 / 세로 균등 분배 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 전체 선택, 복사, 붙여넣기 |
+| `Ctrl+B`, 더블클릭 | 클래스 변경 창 |
+| `0` … `9` | 선택한 박스의 클래스 |
+| `Delete` / `Backspace` | 삭제 |
+| 화살표, Shift+화살표 | 1px, 10px 이동 |
+| `Alt+Shift+L` / `R` / `T` / `D` | 좌 / 우 / 상 / 하 정렬 |
+| `Alt+Shift+C` / `M` | 열별 / 행별 가운데 정렬 |
+| `Alt+Shift+S` | 행 세트별 열 가운데 정렬 |
+| `Alt+Shift+H` / `V` | 가로 / 세로 균등 분배 |
+<!-- /shortcuts -->
+
 
 - `Draw`로 박스를 그리고 `Edit`으로 옮기거나 크기를 바꿉니다(`Ctrl+Q`로 전환). 선택한 박스는 숫자 키 `0`~`9`로 클래스를 바꿉니다.
 - 오른쪽 **Annotation Inspector**에서 클래스별 개수를 보고, 클래스 단위로 한 번에 선택하거나 좌표·크기를 직접 입력합니다.
@@ -69,7 +102,30 @@
 
 ### Refine: 박스를 실제 경계에 맞추기
 
-<img src="images/refine.png" alt="Refine 작업 화면" width="100%">
+<img src="../images/refine.png" alt="Refine 작업 화면" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `R` | Refine 탭 열기 / 닫기 |
+| `E` / `Shift+E` | Selected / All boxes 적용 (현재 모드) |
+| `N` / `Shift+N` | 다음 / 이전 검토 대상 |
+| `F` | 승인하고 다음으로 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `R` | Refine 탭 열기 / 닫기 |
+| `E` / `Shift+E` | Selected / All boxes 적용 (현재 모드) |
+| `N` / `Shift+N` | 다음 / 이전 검토 대상 |
+| `F` | 승인하고 다음으로 |
+<!-- /shortcuts -->
+
 
 손으로 대충 그린 박스를 이미지의 실제 경계에 자동으로 맞춥니다.
 
@@ -78,13 +134,32 @@
 - **Recenter:** 크기는 그대로 두고 대상의 중심으로 옮깁니다.
 - 선택한 박스, 전체 박스, 특정 클래스, **폴더 전체**에 실행하고, 의심스러운 결과는 Review로 하나씩 확인해 승인합니다.
 
-<img src="images/refine-lab.png" alt="Refine Lab" width="100%">
+<img src="../images/refine-lab.png" alt="Refine Lab" width="100%">
 
 **Refine Lab**은 실제 박스를 사례로 놓고 설정을 조정하는 창입니다. 변마다 탐색 범위, 밝기 프로파일, 변화량 그래프, 왜 그 위치를 골랐는지 근거를 보여 주므로 결과를 눈으로 확인하며 클래스별 규칙과 프리셋을 만들 수 있습니다.
 
 ### Template matching과 레이아웃
 
-<img src="images/template-matching.png" alt="Template Matching Setup" width="100%">
+<img src="../images/template-matching.png" alt="Template Matching Setup" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| 마우스 휠, `Ctrl`+마우스 휠 | 스크롤, 포인터 기준 확대 / 축소 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| 마우스 휠, `Ctrl`+마우스 휠 | 스크롤, 포인터 기준 확대 / 축소 |
+<!-- /shortcuts -->
+
 
 - 이미지에서 영역 하나를 템플릿으로 잡으면 비슷한 물체를 모두 찾아 박스로 만듭니다(**Multiple Boxes**).
 - 기준 물체 하나를 찾아 그 주변에 저장해 둔 박스 배치를 한 번에 놓을 수도 있습니다(**Best Match + Layout**). 같은 패턴이 반복되는 이미지에 유용합니다.
@@ -92,7 +167,24 @@
 
 ### Preprocess: SEM/TEM 이미지 보정
 
-<img src="images/preprocess.png" alt="Image Preprocessing" width="100%">
+<img src="../images/preprocess.png" alt="Image Preprocessing" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `Q` | Original ↔ Processed 보기 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `Q` | Original ↔ Processed 보기 |
+<!-- /shortcuts -->
+
 
 - Median, Destripe(줄무늬 제거), Flatten(배경 평탄화), Denoise(경계를 지키는 노이즈 제거), CLAHE, Auto levels, Contrast, Gamma.
 - 필터는 경계 위치를 바꾸지 않으므로, 보정한 이미지(Processed)로 Refine·템플릿 매칭·AI Select를 돌려도 결과 좌표는 원본과 같습니다.
@@ -100,7 +192,7 @@
 
 ### Review: 라벨 품질 검사
 
-<img src="images/review.png" alt="Review 화면" width="100%">
+<img src="../images/review.png" alt="Review 화면" width="100%">
 
 - 폴더를 열면 백그라운드에서 모든 라벨을 검사해, 중복 박스·너무 작은 박스·이미지 밖으로 나간 박스·빠진 필수 클래스를 찾습니다.
 - 이미지 목록에서 문제 있는 이미지만 골라 보고, 검사 결과를 하나씩 따라가며 고칩니다.
@@ -108,7 +200,34 @@
 
 ### Segmentation: 마스크 라벨링
 
-<img src="images/segmentation.png" alt="Segmentation 화면" width="100%">
+<img src="../images/segmentation.png" alt="Segmentation 화면" width="100%">
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `1` … `9`, `0` | 칠할 클래스, Erase |
+| `Numpad +` / `Numpad -` | 브러시 크기 |
+| `B` | 슈퍼픽셀 경계 보이기 / 숨기기 |
+| `Enter` / `Esc` | Polygon 완성 / 취소, AI Select 적용 / 버리기 |
+| `Ctrl+B`, 더블클릭 (Edit) | 영역 클래스 변경 |
+| `Delete` / `Backspace` (Edit) | 선택한 영역 지우기 |
+<!-- /shortcuts -->
+
+<!-- shortcuts -->
+**⌨️ 단축키**
+
+| 키 | 동작 |
+|---|---|
+| `1` … `9`, `0` | 칠할 클래스, Erase |
+| `Numpad +` / `Numpad -` | 브러시 크기 |
+| `B` | 슈퍼픽셀 경계 보이기 / 숨기기 |
+| `Enter` / `Esc` | Polygon 완성 / 취소, AI Select 적용 / 버리기 |
+| `Ctrl+B`, 더블클릭 (Edit) | 영역 클래스 변경 |
+| `Delete` / `Backspace` (Edit) | 선택한 영역 지우기 |
+<!-- /shortcuts -->
+
 
 | 도구 | 동작 |
 |---|---|
@@ -156,22 +275,43 @@ claude mcp add easy-labeling -- "%LOCALAPPDATA%\Easy Labeling\easy-labeling-mcp.
 
 지원 이미지: JPG, PNG, GIF, TIFF (8bit 회색 TIFF는 네이티브로 빠르게 읽음).
 
-## 자주 쓰는 단축키
+## 단축키
 
-| 키 | 동작 |
-|---|---|
-| `A` / `D` | 이전 / 다음 이미지 |
-| `Ctrl+S` | 저장 |
-| `Ctrl+Z` / `Ctrl+Y` | Undo / Redo |
-| `Ctrl+Q` | Draw ↔ Edit (Segmentation은 칠하기 도구 ↔ Edit) |
-| `Q` | Original ↔ Processed 보기 |
-| 마우스 휠, `Alt`/`Ctrl+드래그` | 확대/축소, 화면 이동 |
-| `0`~`9` | 선택한 박스의 클래스 (Segmentation은 칠할 클래스, `0`은 Erase) |
-| 화살표, `Shift+화살표` | 박스 1px, 10px 이동 |
-| `R` | Refine 탭 열기/닫기 |
-| `E` / `Shift+E` | 선택한 박스 / 전체 박스에 Refine 적용 |
-| `N` / `F` | 다음 검토 대상 / 승인하고 다음으로 |
-| `Enter` / `Esc` | Polygon·AI Select 적용 / 취소 |
+입력칸에 포커스가 있으면 숫자 입력을 방해하지 않도록 대부분의 단축키가 동작하지 않습니다.
+
+| 범위 | 키 | 동작 |
+|---|---|---|
+| 공통 | `A` / `D` | 이전 / 다음 이미지 |
+| 공통 | `Ctrl+S` | 저장 |
+| 공통 | `Ctrl+Z`, `Ctrl+Y` / `Ctrl+Shift+Z` | Undo, Redo |
+| 공통 | `Ctrl+Q` | Draw ↔ Edit (Segmentation은 칠하기 도구 ↔ Edit) |
+| 공통 | `Q` | Original ↔ Processed 보기 |
+| 공통 | `Ctrl+L`, `Shift+1`/`2`/`3` | Label-only view, 배경 흰색 / 검은색 / 회색 |
+| 공통 | `Ctrl+H` | 모든 클래스 숨기기 / 보이기 (Segmentation은 마스크 오버레이) |
+| 공통 | `Ctrl+1` … `Ctrl+9` | n번째 라벨 폴더로 전환 |
+| 공통 | `Esc` | 선택 해제, 진행 중인 입력 취소 |
+| 공통 | 마우스 휠, `Alt`/`Ctrl`+드래그 | 확대 / 축소, 화면 이동 |
+| Detection | `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 전체 선택, 복사, 붙여넣기 |
+| Detection | `Ctrl+B`, 더블클릭 | 클래스 변경 창 |
+| Detection | `0` … `9` | 선택한 박스의 클래스 |
+| Detection | `Delete` / `Backspace` | 삭제 |
+| Detection | 화살표, Shift+화살표 | 1px, 10px 이동 |
+| Detection | `Alt+Shift+L` / `R` / `T` / `D` | 좌 / 우 / 상 / 하 정렬 |
+| Detection | `Alt+Shift+C` / `M` | 열별 / 행별 가운데 정렬 |
+| Detection | `Alt+Shift+S` | 행 세트별 열 가운데 정렬 |
+| Detection | `Alt+Shift+H` / `V` | 가로 / 세로 균등 분배 |
+| Refine | `R` | Refine 탭 열기 / 닫기 |
+| Refine | `E` / `Shift+E` | Selected / All boxes 적용 (현재 모드) |
+| Refine | `N` / `Shift+N` | 다음 / 이전 검토 대상 |
+| Refine | `F` | 승인하고 다음으로 |
+| Segmentation | `1` … `9`, `0` | 칠할 클래스, Erase |
+| Segmentation | `Numpad +` / `Numpad -` | 브러시 크기 |
+| Segmentation | `B` | 슈퍼픽셀 경계 보이기 / 숨기기 |
+| Segmentation | `Enter` / `Esc` | Polygon 완성 / 취소, AI Select 적용 / 버리기 |
+| Segmentation | `Ctrl+B`, 더블클릭 (Edit) | 영역 클래스 변경 |
+| Segmentation | `Delete` / `Backspace` (Edit) | 선택한 영역 지우기 |
+| Template Setup | `Ctrl+Q` | Template ROI ↔ Edit ROI |
+| Template Setup | 마우스 휠, `Ctrl`+마우스 휠 | 스크롤, 포인터 기준 확대 / 축소 |
 
 ## 개인정보
 
