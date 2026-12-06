@@ -77,23 +77,6 @@ En el primer inicio, **Load Sample** abre un conjunto de datos de ejemplo (17 im
 | `Alt+Shift+H` / `V` | Distribuir en horizontal / vertical |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Atajos**
-
-| Tecla | Acción |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Seleccionar todo, copiar, pegar |
-| `Ctrl+B`, doble clic | Diálogo de cambio de clase |
-| `0` … `9` | Clase de las cajas seleccionadas |
-| `Delete` / `Backspace` | Eliminar |
-| Flechas, Shift+flechas | Mover 1 px, 10 px |
-| `Alt+Shift+L` / `R` / `T` / `D` | Alinear a la izquierda / derecha / arriba / abajo |
-| `Alt+Shift+C` / `M` | Centrar por columna / por fila |
-| `Alt+Shift+S` | Centrar columnas por grupo de filas |
-| `Alt+Shift+H` / `V` | Distribuir en horizontal / vertical |
-<!-- /shortcuts -->
-
-
 - Dibuja cajas con `Draw` y muévelas o cambia su tamaño con `Edit` (cambia con `Ctrl+Q`). Las teclas `0`–`9` asignan la clase de las cajas seleccionadas.
 - El **Annotation Inspector** de la derecha muestra el recuento por clase, selecciona una clase entera de una vez y acepta coordenadas y tamaños exactos.
 - La pestaña **Transform** alinea, distribuye, mueve y redimensiona muchas cajas a la vez, y aplica disposiciones de cajas guardadas.
@@ -114,18 +97,6 @@ En el primer inicio, **Load Sample** abre un conjunto de datos de ejemplo (17 im
 | `N` / `Shift+N` | Elemento siguiente / anterior a revisar |
 | `F` | Aprobar y pasar al siguiente |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Atajos**
-
-| Tecla | Acción |
-|---|---|
-| `R` | Abrir / cerrar la pestaña Refine |
-| `E` / `Shift+E` | Aplicar a Selected / All boxes (modo actual) |
-| `N` / `Shift+N` | Elemento siguiente / anterior a revisar |
-| `F` | Aprobar y pasar al siguiente |
-<!-- /shortcuts -->
-
 
 Las cajas dibujadas a mano de forma aproximada se ajustan a los bordes reales de la imagen.
 
@@ -151,16 +122,6 @@ Las cajas dibujadas a mano de forma aproximada se ajustan a los bordes reales de
 | Rueda del ratón, `Ctrl`+rueda del ratón | Desplazar, zoom en el puntero |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Atajos**
-
-| Tecla | Acción |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| Rueda del ratón, `Ctrl`+rueda del ratón | Desplazar, zoom en el puntero |
-<!-- /shortcuts -->
-
-
 - Marca una región como plantilla y cada objeto similar se convierte en una caja (**Multiple Boxes**).
 - O encuentra un objeto de referencia y coloca a su alrededor una disposición de cajas guardada en un solo paso (**Best Match + Layout**), útil para patrones repetidos.
 - Previsualiza antes de aplicar, guárdalo como preajuste y **ejecútalo en toda una carpeta**.
@@ -176,15 +137,6 @@ Las cajas dibujadas a mano de forma aproximada se ajustan a los bordes reales de
 |---|---|
 | `Q` | Vista Original ↔ Processed |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Atajos**
-
-| Tecla | Acción |
-|---|---|
-| `Q` | Vista Original ↔ Processed |
-<!-- /shortcuts -->
-
 
 - Median, Destripe (eliminación de rayas), Flatten (aplanado del fondo), Denoise (conservando bordes), CLAHE, Auto levels, Contrast, Gamma.
 - Los filtros conservan la posición de los bordes, así que Refine, template matching y AI Select sobre la imagen Processed dan las mismas coordenadas que sobre la original.
@@ -214,20 +166,6 @@ Las cajas dibujadas a mano de forma aproximada se ajustan a los bordes reales de
 | `Ctrl+B`, doble clic (Edit) | Cambiar la clase de la región |
 | `Delete` / `Backspace` (Edit) | Eliminar la región seleccionada |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Atajos**
-
-| Tecla | Acción |
-|---|---|
-| `1` … `9`, `0` | Clase de pintura, Erase |
-| `Numpad +` / `Numpad -` | Tamaño del pincel |
-| `B` | Mostrar / ocultar los bordes de superpíxeles |
-| `Enter` / `Esc` | Completar / cancelar Polygon; aplicar / descartar AI Select |
-| `Ctrl+B`, doble clic (Edit) | Cambiar la clase de la región |
-| `Delete` / `Backspace` (Edit) | Eliminar la región seleccionada |
-<!-- /shortcuts -->
-
 
 | Herramienta | Qué hace |
 |---|---|

@@ -77,23 +77,6 @@ On first launch, **Load Sample** opens a sample dataset (17 images with boxes, m
 | `Alt+Shift+H` / `V` | Distribute horizontally / vertically |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Shortcuts**
-
-| Key | Action |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Select all, copy, paste |
-| `Ctrl+B`, double-click | Class change dialog |
-| `0` … `9` | Class of the selected boxes |
-| `Delete` / `Backspace` | Delete |
-| Arrows, Shift+arrows | Move by 1 px, 10 px |
-| `Alt+Shift+L` / `R` / `T` / `D` | Align left / right / top / bottom |
-| `Alt+Shift+C` / `M` | Center by column / by row |
-| `Alt+Shift+S` | Center columns per set of rows |
-| `Alt+Shift+H` / `V` | Distribute horizontally / vertically |
-<!-- /shortcuts -->
-
-
 - Draw boxes with `Draw`, move or resize them with `Edit` (switch with `Ctrl+Q`). Number keys `0`–`9` set the class of the selected boxes.
 - The **Annotation Inspector** on the right shows counts per class, selects a whole class at once, and takes exact coordinates and sizes.
 - The **Transform** tab aligns, distributes, moves and resizes many boxes together, and applies saved box layouts.
@@ -114,18 +97,6 @@ On first launch, **Load Sample** opens a sample dataset (17 images with boxes, m
 | `N` / `Shift+N` | Next / previous item to review |
 | `F` | Approve and go to the next |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Shortcuts**
-
-| Key | Action |
-|---|---|
-| `R` | Open / close the Refine tab |
-| `E` / `Shift+E` | Apply to Selected / All boxes (current mode) |
-| `N` / `Shift+N` | Next / previous item to review |
-| `F` | Approve and go to the next |
-<!-- /shortcuts -->
-
 
 Roughly drawn boxes are fitted to the actual boundaries in the image.
 
@@ -151,16 +122,6 @@ The **Refine Lab** tunes settings on real boxes as test cases. For each side it 
 | Mouse wheel, `Ctrl`+mouse wheel | Scroll, zoom at the pointer |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Shortcuts**
-
-| Key | Action |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| Mouse wheel, `Ctrl`+mouse wheel | Scroll, zoom at the pointer |
-<!-- /shortcuts -->
-
-
 - Mark one region as a template and every similar object becomes a box (**Multiple Boxes**).
 - Or find one anchor object and place a saved arrangement of boxes around it in one step (**Best Match + Layout**), useful for repeating patterns.
 - Preview before applying, save it as a preset, and **run it over a whole folder**.
@@ -176,15 +137,6 @@ The **Refine Lab** tunes settings on real boxes as test cases. For each side it 
 |---|---|
 | `Q` | Original ↔ Processed view |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Shortcuts**
-
-| Key | Action |
-|---|---|
-| `Q` | Original ↔ Processed view |
-<!-- /shortcuts -->
-
 
 - Median, Destripe, Flatten (background flattening), Denoise (edge-preserving), CLAHE, Auto levels, Contrast, Gamma.
 - The filters keep edge positions, so Refine, template matching and AI Select on the Processed image give the same coordinates as on the original.
@@ -214,20 +166,6 @@ The **Refine Lab** tunes settings on real boxes as test cases. For each side it 
 | `Ctrl+B`, double-click (Edit) | Change the region's class |
 | `Delete` / `Backspace` (Edit) | Delete the selected region |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Shortcuts**
-
-| Key | Action |
-|---|---|
-| `1` … `9`, `0` | Paint class, Erase |
-| `Numpad +` / `Numpad -` | Brush size |
-| `B` | Show / hide superpixel boundaries |
-| `Enter` / `Esc` | Complete / cancel Polygon; apply / discard AI Select |
-| `Ctrl+B`, double-click (Edit) | Change the region's class |
-| `Delete` / `Backspace` (Edit) | Delete the selected region |
-<!-- /shortcuts -->
-
 
 | Tool | What it does |
 |---|---|

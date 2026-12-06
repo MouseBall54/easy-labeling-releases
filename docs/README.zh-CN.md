@@ -77,23 +77,6 @@
 | `Alt+Shift+H` / `V` | 水平 / 垂直均匀分布 |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ 快捷键**
-
-| 按键 | 作用 |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 全选、复制、粘贴 |
-| `Ctrl+B`, 双击 | 修改类别对话框 |
-| `0` … `9` | 所选框的类别 |
-| `Delete` / `Backspace` | 删除 |
-| 方向键, Shift+方向键 | 移动 1px、10px |
-| `Alt+Shift+L` / `R` / `T` / `D` | 左 / 右 / 上 / 下对齐 |
-| `Alt+Shift+C` / `M` | 按列 / 按行居中对齐 |
-| `Alt+Shift+S` | 按行组对列居中对齐 |
-| `Alt+Shift+H` / `V` | 水平 / 垂直均匀分布 |
-<!-- /shortcuts -->
-
-
 - 用 `Draw` 画框，用 `Edit` 移动或调整大小（`Ctrl+Q` 切换）。数字键 `0`–`9` 修改所选框的类别。
 - 右侧的 **Annotation Inspector** 显示各类别数量，可按类别一次选中，也可直接输入坐标和尺寸。
 - **Transform** 选项卡可对多个框进行对齐、均匀分布、整体移动和统一尺寸，并应用已保存的框布局。
@@ -114,18 +97,6 @@
 | `N` / `Shift+N` | 下一个 / 上一个待审核项 |
 | `F` | 批准并前往下一个 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 快捷键**
-
-| 按键 | 作用 |
-|---|---|
-| `R` | 打开 / 关闭 Refine 选项卡 |
-| `E` / `Shift+E` | 应用到 Selected / All boxes（当前模式） |
-| `N` / `Shift+N` | 下一个 / 上一个待审核项 |
-| `F` | 批准并前往下一个 |
-<!-- /shortcuts -->
-
 
 将手动粗略绘制的框自动贴合到图像的实际边界。
 
@@ -151,16 +122,6 @@
 | 鼠标滚轮, `Ctrl`+鼠标滚轮 | 滚动、以指针为中心缩放 |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ 快捷键**
-
-| 按键 | 作用 |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| 鼠标滚轮, `Ctrl`+鼠标滚轮 | 滚动、以指针为中心缩放 |
-<!-- /shortcuts -->
-
-
 - 在图像中框选一个区域作为模板，即可找出所有相似目标并生成框（**Multiple Boxes**）。
 - 也可以先找到一个基准目标，再在其周围一次性放置已保存的框布局（**Best Match + Layout**），适合重复图案的图像。
 - 预览后再应用，保存为预设后可**对整个文件夹批量运行**。
@@ -176,15 +137,6 @@
 |---|---|
 | `Q` | Original ↔ Processed 视图 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 快捷键**
-
-| 按键 | 作用 |
-|---|---|
-| `Q` | Original ↔ Processed 视图 |
-<!-- /shortcuts -->
-
 
 - Median、Destripe（去条纹）、Flatten（背景平坦化）、Denoise（保边去噪）、CLAHE、Auto levels、Contrast、Gamma。
 - 滤镜不会改变边界位置，因此在校正后的图像（Processed）上运行 Refine、模板匹配和 AI Select，得到的坐标与原图一致。
@@ -214,20 +166,6 @@
 | `Ctrl+B`, 双击 （Edit） | 修改区域类别 |
 | `Delete` / `Backspace` （Edit） | 删除所选区域 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 快捷键**
-
-| 按键 | 作用 |
-|---|---|
-| `1` … `9`, `0` | 涂抹类别、Erase |
-| `Numpad +` / `Numpad -` | 画笔大小 |
-| `B` | 显示 / 隐藏超像素边界 |
-| `Enter` / `Esc` | 完成 / 取消 Polygon，应用 / 放弃 AI Select |
-| `Ctrl+B`, 双击 （Edit） | 修改区域类别 |
-| `Delete` / `Backspace` （Edit） | 删除所选区域 |
-<!-- /shortcuts -->
-
 
 | 工具 | 作用 |
 |---|---|

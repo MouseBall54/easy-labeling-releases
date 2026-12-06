@@ -77,23 +77,6 @@ Beim ersten Start öffnet **Load Sample** einen Beispieldatensatz (17 Bilder mit
 | `Alt+Shift+H` / `V` | Horizontal / vertikal verteilen |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Tastenkürzel**
-
-| Taste | Aktion |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Alles auswählen, kopieren, einfügen |
-| `Ctrl+B`, Doppelklick | Dialog zum Klassenwechsel |
-| `0` … `9` | Klasse der ausgewählten Boxen |
-| `Delete` / `Backspace` | Löschen |
-| Pfeiltasten, Shift+Pfeiltasten | Um 1 px, 10 px verschieben |
-| `Alt+Shift+L` / `R` / `T` / `D` | Links / rechts / oben / unten ausrichten |
-| `Alt+Shift+C` / `M` | Spaltenweise / zeilenweise zentrieren |
-| `Alt+Shift+S` | Spalten je Zeilengruppe zentrieren |
-| `Alt+Shift+H` / `V` | Horizontal / vertikal verteilen |
-<!-- /shortcuts -->
-
-
 - Boxen mit `Draw` zeichnen, mit `Edit` verschieben oder in der Größe ändern (Wechsel mit `Ctrl+Q`). Die Zifferntasten `0`–`9` setzen die Klasse der ausgewählten Boxen.
 - Der **Annotation Inspector** rechts zeigt die Anzahl pro Klasse, wählt eine ganze Klasse auf einmal aus und nimmt genaue Koordinaten und Größen an.
 - Der Reiter **Transform** richtet viele Boxen gemeinsam aus, verteilt, verschiebt und skaliert sie und wendet gespeicherte Box-Layouts an.
@@ -114,18 +97,6 @@ Beim ersten Start öffnet **Load Sample** einen Beispieldatensatz (17 Bilder mit
 | `N` / `Shift+N` | Nächster / vorheriger Prüfpunkt |
 | `F` | Freigeben und weiter |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Tastenkürzel**
-
-| Taste | Aktion |
-|---|---|
-| `R` | Refine-Reiter öffnen / schließen |
-| `E` / `Shift+E` | Auf Selected / All boxes anwenden (aktueller Modus) |
-| `N` / `Shift+N` | Nächster / vorheriger Prüfpunkt |
-| `F` | Freigeben und weiter |
-<!-- /shortcuts -->
-
 
 Grob von Hand gezeichnete Boxen werden an die tatsächlichen Kanten im Bild angepasst.
 
@@ -151,16 +122,6 @@ Das **Refine Lab** stellt Einstellungen an echten Boxen als Testfällen ein. Fü
 | Mausrad, `Ctrl`+mausrad | Scrollen, am Zeiger zoomen |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Tastenkürzel**
-
-| Taste | Aktion |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| Mausrad, `Ctrl`+mausrad | Scrollen, am Zeiger zoomen |
-<!-- /shortcuts -->
-
-
 - Einen Bereich als Vorlage markieren: Jedes ähnliche Objekt wird zur Box (**Multiple Boxes**).
 - Oder ein Ankerobjekt finden und ein gespeichertes Box-Layout in einem Schritt darum platzieren (**Best Match + Layout**), praktisch bei sich wiederholenden Mustern.
 - Vor dem Anwenden in der Vorschau prüfen, als Preset speichern und **auf einen ganzen Ordner anwenden**.
@@ -176,15 +137,6 @@ Das **Refine Lab** stellt Einstellungen an echten Boxen als Testfällen ein. Fü
 |---|---|
 | `Q` | Ansicht Original ↔ Processed |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Tastenkürzel**
-
-| Taste | Aktion |
-|---|---|
-| `Q` | Ansicht Original ↔ Processed |
-<!-- /shortcuts -->
-
 
 - Median, Destripe (Streifenentfernung), Flatten (Hintergrundausgleich), Denoise (kantenerhaltend), CLAHE, Auto levels, Contrast, Gamma.
 - Die Filter verschieben keine Kanten; Refine, Template matching und AI Select liefern auf dem Processed-Bild dieselben Koordinaten wie auf dem Original.
@@ -214,20 +166,6 @@ Das **Refine Lab** stellt Einstellungen an echten Boxen als Testfällen ein. Fü
 | `Ctrl+B`, Doppelklick (Edit) | Klasse des Bereichs ändern |
 | `Delete` / `Backspace` (Edit) | Ausgewählten Bereich löschen |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Tastenkürzel**
-
-| Taste | Aktion |
-|---|---|
-| `1` … `9`, `0` | Malklasse, Erase |
-| `Numpad +` / `Numpad -` | Pinselgröße |
-| `B` | Superpixel-Grenzen ein- / ausblenden |
-| `Enter` / `Esc` | Polygon abschließen / abbrechen; AI Select übernehmen / verwerfen |
-| `Ctrl+B`, Doppelklick (Edit) | Klasse des Bereichs ändern |
-| `Delete` / `Backspace` (Edit) | Ausgewählten Bereich löschen |
-<!-- /shortcuts -->
-
 
 | Werkzeug | Funktion |
 |---|---|

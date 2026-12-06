@@ -77,23 +77,6 @@ Na primeira execução, **Load Sample** abre um conjunto de dados de exemplo (17
 | `Alt+Shift+H` / `V` | Distribuir na horizontal / vertical |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Atalhos**
-
-| Tecla | Ação |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Selecionar tudo, copiar, colar |
-| `Ctrl+B`, clique duplo | Janela de troca de classe |
-| `0` … `9` | Classe das caixas selecionadas |
-| `Delete` / `Backspace` | Excluir |
-| Setas, Shift+setas | Mover 1 px, 10 px |
-| `Alt+Shift+L` / `R` / `T` / `D` | Alinhar à esquerda / direita / em cima / embaixo |
-| `Alt+Shift+C` / `M` | Centralizar por coluna / por linha |
-| `Alt+Shift+S` | Centralizar colunas por grupo de linhas |
-| `Alt+Shift+H` / `V` | Distribuir na horizontal / vertical |
-<!-- /shortcuts -->
-
-
 - Desenhe caixas com `Draw` e mova ou redimensione com `Edit` (alterne com `Ctrl+Q`). As teclas `0`–`9` definem a classe das caixas selecionadas.
 - O **Annotation Inspector** à direita mostra a contagem por classe, seleciona uma classe inteira de uma vez e aceita coordenadas e tamanhos exatos.
 - A aba **Transform** alinha, distribui, move e redimensiona várias caixas juntas, e aplica layouts de caixas salvos.
@@ -114,18 +97,6 @@ Na primeira execução, **Load Sample** abre um conjunto de dados de exemplo (17
 | `N` / `Shift+N` | Próximo / anterior item a revisar |
 | `F` | Aprovar e ir para o próximo |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Atalhos**
-
-| Tecla | Ação |
-|---|---|
-| `R` | Abrir / fechar a aba Refine |
-| `E` / `Shift+E` | Aplicar a Selected / All boxes (modo atual) |
-| `N` / `Shift+N` | Próximo / anterior item a revisar |
-| `F` | Aprovar e ir para o próximo |
-<!-- /shortcuts -->
-
 
 Caixas desenhadas à mão de forma aproximada são ajustadas às bordas reais da imagem.
 
@@ -151,16 +122,6 @@ O **Refine Lab** ajusta as configurações usando caixas reais como casos de tes
 | Roda do mouse, `Ctrl`+roda do mouse | Rolar, zoom no ponteiro |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Atalhos**
-
-| Tecla | Ação |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| Roda do mouse, `Ctrl`+roda do mouse | Rolar, zoom no ponteiro |
-<!-- /shortcuts -->
-
-
 - Marque uma região como modelo e cada objeto semelhante vira uma caixa (**Multiple Boxes**).
 - Ou encontre um objeto de referência e posicione ao redor dele um layout de caixas salvo, em uma única etapa (**Best Match + Layout**), útil para padrões repetidos.
 - Visualize antes de aplicar, salve como predefinição e **execute em uma pasta inteira**.
@@ -176,15 +137,6 @@ O **Refine Lab** ajusta as configurações usando caixas reais como casos de tes
 |---|---|
 | `Q` | Visualização Original ↔ Processed |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Atalhos**
-
-| Tecla | Ação |
-|---|---|
-| `Q` | Visualização Original ↔ Processed |
-<!-- /shortcuts -->
-
 
 - Median, Destripe (remoção de listras), Flatten (nivelamento do fundo), Denoise (preservando bordas), CLAHE, Auto levels, Contrast, Gamma.
 - Os filtros preservam a posição das bordas, então Refine, template matching e AI Select na imagem Processed dão as mesmas coordenadas que na original.
@@ -214,20 +166,6 @@ O **Refine Lab** ajusta as configurações usando caixas reais como casos de tes
 | `Ctrl+B`, clique duplo (Edit) | Trocar a classe da região |
 | `Delete` / `Backspace` (Edit) | Excluir a região selecionada |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Atalhos**
-
-| Tecla | Ação |
-|---|---|
-| `1` … `9`, `0` | Classe de pintura, Erase |
-| `Numpad +` / `Numpad -` | Tamanho do pincel |
-| `B` | Mostrar / ocultar as bordas dos superpixels |
-| `Enter` / `Esc` | Concluir / cancelar Polygon; aplicar / descartar AI Select |
-| `Ctrl+B`, clique duplo (Edit) | Trocar a classe da região |
-| `Delete` / `Backspace` (Edit) | Excluir a região selecionada |
-<!-- /shortcuts -->
-
 
 | Ferramenta | O que faz |
 |---|---|

@@ -77,23 +77,6 @@
 | `Alt+Shift+H` / `V` | 水平 / 垂直平均分布 |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ 快速鍵**
-
-| 按鍵 | 作用 |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 全選、複製、貼上 |
-| `Ctrl+B`, 按兩下 | 變更類別對話框 |
-| `0` … `9` | 所選框的類別 |
-| `Delete` / `Backspace` | 刪除 |
-| 方向鍵, Shift+方向鍵 | 移動 1px、10px |
-| `Alt+Shift+L` / `R` / `T` / `D` | 靠左 / 靠右 / 靠上 / 靠下對齊 |
-| `Alt+Shift+C` / `M` | 依欄 / 依列置中對齊 |
-| `Alt+Shift+S` | 依列組將欄置中對齊 |
-| `Alt+Shift+H` / `V` | 水平 / 垂直平均分布 |
-<!-- /shortcuts -->
-
-
 - 用 `Draw` 畫框，用 `Edit` 移動或調整大小（`Ctrl+Q` 切換）。數字鍵 `0`–`9` 變更所選框的類別。
 - 右側的 **Annotation Inspector** 顯示各類別數量，可依類別一次選取，也可直接輸入座標與尺寸。
 - **Transform** 分頁可將多個框對齊、平均分布、一起移動、統一尺寸，並套用已儲存的框版面配置。
@@ -114,18 +97,6 @@
 | `N` / `Shift+N` | 下一個 / 上一個待審核項目 |
 | `F` | 核准並前往下一個 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 快速鍵**
-
-| 按鍵 | 作用 |
-|---|---|
-| `R` | 開啟 / 關閉 Refine 分頁 |
-| `E` / `Shift+E` | 套用到 Selected / All boxes（目前模式） |
-| `N` / `Shift+N` | 下一個 / 上一個待審核項目 |
-| `F` | 核准並前往下一個 |
-<!-- /shortcuts -->
-
 
 將手動大略繪製的框自動貼合到影像的實際邊界。
 
@@ -151,16 +122,6 @@
 | 滑鼠滾輪, `Ctrl`+滑鼠滾輪 | 捲動、以指標為中心縮放 |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ 快速鍵**
-
-| 按鍵 | 作用 |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| 滑鼠滾輪, `Ctrl`+滑鼠滾輪 | 捲動、以指標為中心縮放 |
-<!-- /shortcuts -->
-
-
 - 在影像中框選一個區域作為範本，就能找出所有相似物體並建立框（**Multiple Boxes**）。
 - 也可以先找到一個基準物體，再於其周圍一次放置已儲存的框版面配置（**Best Match + Layout**），適合重複圖案的影像。
 - 預覽後再套用，儲存為預設後可**對整個資料夾批次執行**。
@@ -176,15 +137,6 @@
 |---|---|
 | `Q` | Original ↔ Processed 檢視 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 快速鍵**
-
-| 按鍵 | 作用 |
-|---|---|
-| `Q` | Original ↔ Processed 檢視 |
-<!-- /shortcuts -->
-
 
 - Median、Destripe（去除條紋）、Flatten（背景平坦化）、Denoise（保留邊緣的降噪）、CLAHE、Auto levels、Contrast、Gamma。
 - 濾鏡不會改變邊界位置，因此在校正後的影像（Processed）上執行 Refine、範本比對與 AI Select，得到的座標與原始影像相同。
@@ -214,20 +166,6 @@
 | `Ctrl+B`, 按兩下 （Edit） | 變更區域類別 |
 | `Delete` / `Backspace` （Edit） | 刪除所選區域 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 快速鍵**
-
-| 按鍵 | 作用 |
-|---|---|
-| `1` … `9`, `0` | 塗色類別、Erase |
-| `Numpad +` / `Numpad -` | 筆刷大小 |
-| `B` | 顯示 / 隱藏超像素邊界 |
-| `Enter` / `Esc` | 完成 / 取消 Polygon，套用 / 捨棄 AI Select |
-| `Ctrl+B`, 按兩下 （Edit） | 變更區域類別 |
-| `Delete` / `Backspace` （Edit） | 刪除所選區域 |
-<!-- /shortcuts -->
-
 
 | 工具 | 作用 |
 |---|---|

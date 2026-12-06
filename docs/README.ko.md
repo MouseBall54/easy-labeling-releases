@@ -77,23 +77,6 @@
 | `Alt+Shift+H` / `V` | 가로 / 세로 균등 분배 |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ 단축키**
-
-| 키 | 동작 |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | 전체 선택, 복사, 붙여넣기 |
-| `Ctrl+B`, 더블클릭 | 클래스 변경 창 |
-| `0` … `9` | 선택한 박스의 클래스 |
-| `Delete` / `Backspace` | 삭제 |
-| 화살표, Shift+화살표 | 1px, 10px 이동 |
-| `Alt+Shift+L` / `R` / `T` / `D` | 좌 / 우 / 상 / 하 정렬 |
-| `Alt+Shift+C` / `M` | 열별 / 행별 가운데 정렬 |
-| `Alt+Shift+S` | 행 세트별 열 가운데 정렬 |
-| `Alt+Shift+H` / `V` | 가로 / 세로 균등 분배 |
-<!-- /shortcuts -->
-
-
 - `Draw`로 박스를 그리고 `Edit`으로 옮기거나 크기를 바꿉니다(`Ctrl+Q`로 전환). 선택한 박스는 숫자 키 `0`~`9`로 클래스를 바꿉니다.
 - 오른쪽 **Annotation Inspector**에서 클래스별 개수를 보고, 클래스 단위로 한 번에 선택하거나 좌표·크기를 직접 입력합니다.
 - **Transform** 탭으로 여러 박스를 정렬·균등 분배·함께 이동·크기 통일하고, 저장한 박스 레이아웃을 적용합니다.
@@ -114,18 +97,6 @@
 | `N` / `Shift+N` | 다음 / 이전 검토 대상 |
 | `F` | 승인하고 다음으로 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 단축키**
-
-| 키 | 동작 |
-|---|---|
-| `R` | Refine 탭 열기 / 닫기 |
-| `E` / `Shift+E` | Selected / All boxes 적용 (현재 모드) |
-| `N` / `Shift+N` | 다음 / 이전 검토 대상 |
-| `F` | 승인하고 다음으로 |
-<!-- /shortcuts -->
-
 
 손으로 대충 그린 박스를 이미지의 실제 경계에 자동으로 맞춥니다.
 
@@ -151,16 +122,6 @@
 | 마우스 휠, `Ctrl`+마우스 휠 | 스크롤, 포인터 기준 확대 / 축소 |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ 단축키**
-
-| 키 | 동작 |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| 마우스 휠, `Ctrl`+마우스 휠 | 스크롤, 포인터 기준 확대 / 축소 |
-<!-- /shortcuts -->
-
-
 - 이미지에서 영역 하나를 템플릿으로 잡으면 비슷한 물체를 모두 찾아 박스로 만듭니다(**Multiple Boxes**).
 - 기준 물체 하나를 찾아 그 주변에 저장해 둔 박스 배치를 한 번에 놓을 수도 있습니다(**Best Match + Layout**). 같은 패턴이 반복되는 이미지에 유용합니다.
 - 결과를 미리 보고 적용하며, 프리셋으로 저장해 **폴더 전체에 일괄 실행**합니다.
@@ -176,15 +137,6 @@
 |---|---|
 | `Q` | Original ↔ Processed 보기 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 단축키**
-
-| 키 | 동작 |
-|---|---|
-| `Q` | Original ↔ Processed 보기 |
-<!-- /shortcuts -->
-
 
 - Median, Destripe(줄무늬 제거), Flatten(배경 평탄화), Denoise(경계를 지키는 노이즈 제거), CLAHE, Auto levels, Contrast, Gamma.
 - 필터는 경계 위치를 바꾸지 않으므로, 보정한 이미지(Processed)로 Refine·템플릿 매칭·AI Select를 돌려도 결과 좌표는 원본과 같습니다.
@@ -214,20 +166,6 @@
 | `Ctrl+B`, 더블클릭 (Edit) | 영역 클래스 변경 |
 | `Delete` / `Backspace` (Edit) | 선택한 영역 지우기 |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ 단축키**
-
-| 키 | 동작 |
-|---|---|
-| `1` … `9`, `0` | 칠할 클래스, Erase |
-| `Numpad +` / `Numpad -` | 브러시 크기 |
-| `B` | 슈퍼픽셀 경계 보이기 / 숨기기 |
-| `Enter` / `Esc` | Polygon 완성 / 취소, AI Select 적용 / 버리기 |
-| `Ctrl+B`, 더블클릭 (Edit) | 영역 클래스 변경 |
-| `Delete` / `Backspace` (Edit) | 선택한 영역 지우기 |
-<!-- /shortcuts -->
-
 
 | 도구 | 동작 |
 |---|---|

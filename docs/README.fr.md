@@ -77,23 +77,6 @@ Au premier lancement, **Load Sample** ouvre un jeu de données d'exemple (17 ima
 | `Alt+Shift+H` / `V` | Répartir horizontalement / verticalement |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Raccourcis**
-
-| Touche | Action |
-|---|---|
-| `Ctrl+A`, `Ctrl+C`, `Ctrl+V` | Tout sélectionner, copier, coller |
-| `Ctrl+B`, double-clic | Fenêtre de changement de classe |
-| `0` … `9` | Classe des boîtes sélectionnées |
-| `Delete` / `Backspace` | Supprimer |
-| Flèches, Shift+flèches | Déplacer de 1 px, 10 px |
-| `Alt+Shift+L` / `R` / `T` / `D` | Aligner à gauche / droite / en haut / en bas |
-| `Alt+Shift+C` / `M` | Centrer par colonne / par ligne |
-| `Alt+Shift+S` | Centrer les colonnes par groupe de lignes |
-| `Alt+Shift+H` / `V` | Répartir horizontalement / verticalement |
-<!-- /shortcuts -->
-
-
 - Dessinez des boîtes avec `Draw`, déplacez-les ou redimensionnez-les avec `Edit` (bascule avec `Ctrl+Q`). Les touches `0`–`9` définissent la classe des boîtes sélectionnées.
 - L'**Annotation Inspector** à droite affiche le nombre par classe, sélectionne une classe entière d'un coup et accepte des coordonnées et tailles exactes.
 - L'onglet **Transform** aligne, répartit, déplace et redimensionne plusieurs boîtes ensemble, et applique des dispositions de boîtes enregistrées.
@@ -114,18 +97,6 @@ Au premier lancement, **Load Sample** ouvre un jeu de données d'exemple (17 ima
 | `N` / `Shift+N` | Élément suivant / précédent à relire |
 | `F` | Approuver et passer au suivant |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Raccourcis**
-
-| Touche | Action |
-|---|---|
-| `R` | Ouvrir / fermer l'onglet Refine |
-| `E` / `Shift+E` | Appliquer à Selected / All boxes (mode actuel) |
-| `N` / `Shift+N` | Élément suivant / précédent à relire |
-| `F` | Approuver et passer au suivant |
-<!-- /shortcuts -->
-
 
 Les boîtes tracées grossièrement à la main sont ajustées aux contours réels de l'image.
 
@@ -151,16 +122,6 @@ Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas 
 | Molette, `Ctrl`+molette | Défiler, zoomer sous le pointeur |
 <!-- /shortcuts -->
 
-<!-- shortcuts -->
-**⌨️ Raccourcis**
-
-| Touche | Action |
-|---|---|
-| `Ctrl+Q` | Template ROI ↔ Edit ROI |
-| Molette, `Ctrl`+molette | Défiler, zoomer sous le pointeur |
-<!-- /shortcuts -->
-
-
 - Désignez une zone comme modèle : chaque objet similaire devient une boîte (**Multiple Boxes**).
 - Ou trouvez un objet de référence et placez autour de lui une disposition de boîtes enregistrée en une seule étape (**Best Match + Layout**), utile pour les motifs répétés.
 - Prévisualisez avant d'appliquer, enregistrez un préréglage et **exécutez-le sur tout un dossier**.
@@ -176,15 +137,6 @@ Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas 
 |---|---|
 | `Q` | Vue Original ↔ Processed |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Raccourcis**
-
-| Touche | Action |
-|---|---|
-| `Q` | Vue Original ↔ Processed |
-<!-- /shortcuts -->
-
 
 - Median, Destripe (suppression des stries), Flatten (aplanissement du fond), Denoise (préservant les contours), CLAHE, Auto levels, Contrast, Gamma.
 - Les filtres conservent la position des contours : Refine, le template matching et AI Select sur l'image Processed donnent les mêmes coordonnées que sur l'original.
@@ -214,20 +166,6 @@ Le **Refine Lab** règle les paramètres sur de vraies boîtes prises comme cas 
 | `Ctrl+B`, double-clic (Edit) | Changer la classe de la région |
 | `Delete` / `Backspace` (Edit) | Supprimer la région sélectionnée |
 <!-- /shortcuts -->
-
-<!-- shortcuts -->
-**⌨️ Raccourcis**
-
-| Touche | Action |
-|---|---|
-| `1` … `9`, `0` | Classe de peinture, Erase |
-| `Numpad +` / `Numpad -` | Taille du pinceau |
-| `B` | Afficher / masquer les contours des superpixels |
-| `Enter` / `Esc` | Terminer / annuler Polygon ; appliquer / abandonner AI Select |
-| `Ctrl+B`, double-clic (Edit) | Changer la classe de la région |
-| `Delete` / `Backspace` (Edit) | Supprimer la région sélectionnée |
-<!-- /shortcuts -->
-
 
 | Outil | Rôle |
 |---|---|
