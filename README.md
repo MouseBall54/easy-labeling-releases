@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="images/flags/us.png" height="14" alt=""> <b>English</b> &nbsp;·&nbsp;
-  <a href="docs/README.ko.md"><img src="images/flags/kr.png" height="14" alt=""> 한국어</a> &nbsp;·&nbsp;
-  <a href="docs/README.ja.md"><img src="images/flags/jp.png" height="14" alt=""> 日本語</a> &nbsp;·&nbsp;
-  <a href="docs/README.zh-CN.md"><img src="images/flags/cn.png" height="14" alt=""> 简体中文</a> &nbsp;·&nbsp;
-  <a href="docs/README.zh-TW.md"><img src="images/flags/tw.png" height="14" alt=""> 繁體中文</a> &nbsp;·&nbsp;
-  <a href="docs/README.es.md"><img src="images/flags/es.png" height="14" alt=""> Español</a> &nbsp;·&nbsp;
-  <a href="docs/README.fr.md"><img src="images/flags/fr.png" height="14" alt=""> Français</a> &nbsp;·&nbsp;
-  <a href="docs/README.de.md"><img src="images/flags/de.png" height="14" alt=""> Deutsch</a> &nbsp;·&nbsp;
-  <a href="docs/README.pt-BR.md"><img src="images/flags/br.png" height="14" alt=""> Português</a>
+  <img src="images/flags/us.png" height="14" alt="">&nbsp;<b>English</b> &nbsp;·&nbsp;
+  <a href="docs/README.ko.md"><img src="images/flags/kr.png" height="14" alt="">&nbsp;한국어</a> &nbsp;·&nbsp;
+  <a href="docs/README.ja.md"><img src="images/flags/jp.png" height="14" alt="">&nbsp;日本語</a> &nbsp;·&nbsp;
+  <a href="docs/README.zh-CN.md"><img src="images/flags/cn.png" height="14" alt="">&nbsp;简体中文</a> &nbsp;·&nbsp;
+  <a href="docs/README.zh-TW.md"><img src="images/flags/tw.png" height="14" alt="">&nbsp;繁體中文</a> &nbsp;·&nbsp;
+  <a href="docs/README.es.md"><img src="images/flags/es.png" height="14" alt="">&nbsp;Español</a> &nbsp;·&nbsp;
+  <a href="docs/README.fr.md"><img src="images/flags/fr.png" height="14" alt="">&nbsp;Français</a> &nbsp;·&nbsp;
+  <a href="docs/README.de.md"><img src="images/flags/de.png" height="14" alt="">&nbsp;Deutsch</a> &nbsp;·&nbsp;
+  <a href="docs/README.pt-BR.md"><img src="images/flags/br.png" height="14" alt="">&nbsp;Português</a>
 </p>
 
 <p align="center">
